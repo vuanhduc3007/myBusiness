@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-label="Duckcute Shop logo">
+  <defs>
+    <style>
+      .stroke{stroke:#35506a;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+      .text{font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif;
+            fill:#3a5066}
+    </style>
+  </defs>
+
+  <!-- Icon group -->
+  <g transform="translate(20,20)">
+    <!-- circular badge -->
+    <circle cx="140" cy="140" r="140" fill="#a9daf7" class="stroke"/>
+    <!-- bubbles -->
+    <circle cx="215" cy="75" r="10" fill="#ffffff" opacity="0.95"/>
+    <circle cx="245" cy="120" r="16" fill="#ffffff" opacity="0.95"/>
+    <circle cx="230" cy="195" r="12" fill="#ffffff" opacity="0.95"/>
+    <circle cx="90" cy="110" r="12" fill="#ffffff" opacity="0.95"/>
+    <!-- duck body -->
+    <g>
+      <!-- body shape -->
+      <path class="stroke" fill="#ffd54a"
+            d="M85,210
+               c-5,-25 10,-45 30,-55
+               c-18,-12 -27,-33 -23,-54
+               c5,-26 30,-49 64,-49
+               c43,0 70,34 70,70
+               c0,6 -1,12 -3,18
+               c14,-7 32,-6 46,2
+               c6,4 6,12 -1,16
+               c-19,12 -46,17 -70,5
+               c-6,25 -20,41 -38,51
+               c-21,12 -49,10 -75,-4z"/>
+      <!-- wing -->
+      <path class="stroke" fill="none"
+            d="M125,195
+               c20,10 45,-5 52,-30
+               m-60,4
+               c10,8 24,8 34,3"/>
+      <!-- eye -->
+      <circle cx="170" cy="110" r="12" fill="#2e4356"/>
+      <!-- beak (no dot/nostril) -->
+      <path class="stroke" fill="#f28f3b"
+            d="M230,150
+               c18,-10 35,-10 48,-6
+               c8,3 8,13 0,16
+               c-15,6 -33,7 -52,-2z"/>
+    </g>
+  </g>
+
+  <!-- Text on the right -->
+  <g transform="translate(360,120)">
+    <text class="text" x="0" y="0" font-size="96" font-weight="700">Duckcute</text>
+    <text class="text" x="8" y="72" font-size="52" letter-spacing="8" font-weight="700">SHOP</text>
+  </g>
+</svg>

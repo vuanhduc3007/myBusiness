@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="./assets/img/logo/duck_logo_circle_transparent.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Duckcute Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="./assets/font/icon/themify-icons/themify-icons.css">
+    <!-- link file css -->
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/grid.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="stylesheet" href="./assets/css/trangchu.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="grid wide">
+                <!-- Navbar -->
+            <div class="navbar hide-on-mobile-and-tablet pt-12">
+                <ul class="navbar__list">
+                    <li class="navbar__list-item navbar__list-home"><a href="#" class="navbar__link"><i class="navbar__icon ti-home"></i>Trang chủ</a></li>
+                    <li class="navbar__list-item navbar__list-product"><a href="./products.html" class="navbar__link">Sản phẩm</a></li>
+                    <li class="navbar__list-item navbar__list-sale "><a href="" class="navbar__link">Khuyến mãi</a></li>
+                    <li class="navbar__list-item navbar__list-social navbar-separate"><a href="" class="navbar__link">Facebook</a></li>
+                    <li class="navbar__list-item navbar__list-social "><a href="" class="navbar__link navbar__link-zalo">Zalo</a></li>
+                </ul>
+                <ul class="navbar__list">
+                    <li class="navbar__list-item navbar__list-item-notify">
+                        <a href="" class="navbar__link navbar__notify-link">
+                        Thông báo
+                        <i class="navbar__icon ti-bell"></i>
+                        </a>        
+
+                        <!-- Notification -->
+                        <div class="header__notify">
+                            <header class="header__notify-header">
+                                <h3>Thông báo mới</h3>
+                            </header>
+                            <!-- Notification List -->
+                            <ul class="header__notify-list">
+                                <li class="header__notify-item header__notify-item--unseen">
+                                    <img src="./assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
+                                    <div class="header__notify-info">
+                                        <span class="header__notify-name">
+                                            Hello 
+                                            <i class="notify-icon ti-face-smile"></i>
+                                        </span>
+                                        <span class="header__notify-description">
+                                            Chào mừng bạn đến với Duckcute Shop !
+                                        </span>
+                                    </div>
+                                </li>
+                                <li class="header__notify-item ">
+                                    <img src="./assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
+                                    <div class="header__notify-info">
+                                        <span class="header__notify-name">
+                                            Hello 
+                                            <i class="notify-icon ti-face-smile"></i>
+                                        </span>
+                                        <span class="header__notify-description">
+                                            Chào mừng bạn đến với Duckcute Shop !
+                                        </span>
+                                    </div>
+                                </li>
+                                <li class="header__notify-item ">
+                                    <img src="./assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
+                                    <div class="header__notify-info">
+                                        <span class="header__notify-name">
+                                            Hello 
+                                            <i class="notify-icon ti-face-smile"></i>
+                                        </span>
+                                        <span class="header__notify-description">
+                                            Chào mừng bạn đến với Duckcute Shop !
+                                        </span>
+                                    </div>
+                                </li>
+                                
+                            </ul>
+                            <footer class="header__notify-footer">
+                            <a href="" class="header__notify-footer-btn">Xem tất cả</a>
+                            </footer>
+                        </div>
+                    </li>
+
+                    <li class="navbar__list-item">
+                        <a href="" class="navbar__link">
+                            Trợ giúp
+                            <i class="navbar__icon ti-help-alt"></i>
+                        </a>
+                    </li>
+
+                    <!-- Register and Login-->
+                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__register navbar-strong navbar-separate">Đăng ký</li>
+                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__login navbar-strong">Đăng nhập</li>
+
+                    <!-- User -->
+                    <!-- <li class="navbar__list-item navbar-strong navbar__user">
+                        <a href="" class="navbar__link navbar__link-user">
+                            <img src="./assets/img/header/navbar/user/images.png" alt="Avatar" class="navbar__user-avatar">
+                            <span class="navbar__user-name">Vũ Anh Đức</span>
+                        </a>
+                        <ul class="navbar__user-menu ">
+                            <li class="navbar__user-item navbar__user-item-account">
+                                <a href="" class="navbar__user-link ">Tài khoản</a>
+                            </li>
+                            <li class="navbar__user-item">
+                                <a href="" class="navbar__user-link">Địa chỉ</a>
+                            </li>
+                            <li class="navbar__user-item">
+                                <a href="" class="navbar__user-link">Đơn hàng</a>
+                            </li>
+                            <li class="navbar__user-item navbar__user-item-exit">
+                                <a href="" class="navbar__user-link navbar__user-link-exit">Đăng xuất</a>
+                            </li>
+                        </ul>
+                    </li> -->
+                </ul>
+            </div>   
+
+            <!-- Search top -->
+            <div class="search-top">
+                <div class="header__logo">
+                    <a href="./index.html" class="header__logo-link">
+                        <img src="./assets/img/logo/duck_logo_circle_transparent-5.png" alt="Duckcute Shop" class="header__logo-img-tablet">
+                        <img src="./assets/img/header/logo/logo_alpha_0.1.png" alt="Duckcute Shop" class="header__logo-img-pc">
+                    </a>
+                </div>
+                <!-- Search -->
+                <div class="header__search">
+                    <div class="header__search-ipwrap">
+                        <input type="text" placeholder="Nhập để tìm kiếm sản phẩm" class="header__search-input">
+                        <!-- Search history -->
+                        <div class="header__search-history">
+                            <h3 class="header__search-history__heading">
+                                Lịch sử tìm kiếm
+                            </h3>
+                            <ul class="header__search-history-list"></ul>
+                        </div>
+                    </div>
+                    <div class="header__search-icon">
+                        <i class="ti-search"></i>
+                    </div>
+                </div>
+                <!-- Cart -->
+                <div class="header__cart">
+                    <i class="ti-shopping-cart"></i>
+                    <span class="header__cart-notice">3</span>
+                    <div class="header__cart-container">
+                        <!-- Cart Empty -->
+                    <!-- <div class="header__cart-list header__cart-empty">
+                        <img src="./assets/img/header/cart_empty/790074dd-7964-4889-b733-309ce87bdc41.png" alt="Giỏ hàng trống" class="cart-empty__img">
+                        <div class="header__cart-empty-comment">Giỏ hàng trống</div>
+                    </div> -->
+
+                    <!-- Cart Filled -->
+                     <div class="header__cart-list header__cart-list-filled">
+                        <div class="header__cart-list-filled__comment">Sản phẩm đã thêm</div>
+                            <ul class="header__cart-list-filled">
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="header__cart-filled__item">
+                                    <img src="./assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
+                                    <div class="header__cart-filled___info">
+                                        <div class="header__cart-filled__head">
+                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
+                                                <div class="header__cart-filled__span">
+                                                    <span class="header__cart-filled__price">200.000đ</span>
+                                                    <span class="header__cart-filled__multiply">x</span>
+                                                    <span class="header__cart-filled__quantity">2</span>
+                                                </div>
+                                        </div>
+                                        <div class="header__cart-filled__body">
+                                            <span class="header__cart-filled__description">
+                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
+                                            </span>
+                                            <span class="header__cart-filled__delete">Xóa</span>
+                                        </div>
+                                    </div>
+                                </li>
+
+                            </ul>
+                            <button class="btn cart-button">Xem giỏ hàng</button>
+                    </div>
+                    </div>
+                </div>
+                <!-- Category-for-mobile-and-tablet -->
+                <div class="mobile-category">
+                        <i class="fa fa-bars"></i>
+
+                    <ul class="mobile-category-list">
+                            <li href="" class="category-item category-item--active">
+                                <a href="" class="category-item__link">Nước giặt</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Bột giặt</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Viên giặt</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Xả vải</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Lau sàn</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Tẩy toilet</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Rửa chén</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Sữa tắm & Dầu gội</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Tẩy cổ áo</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Sáp thơm</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Xịt phòng</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Lau kính</a>
+                            </li>
+                            <li href="" class="category-item">
+                                <a href="" class="category-item__link">Nước hoa</a>
+                            </li>
+                        </ul>
+                </div>
+                    
+            </div> 
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="main__container grid wide">
+            <!-- Hero Section -->
+            <section class="hero row">
+                <div class="hero__video">
+                    <video autoplay muted loop playsinline>
+                    <source src="./assets/vids/Intro.mp4" type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ video.
+                    </video>
+                </div>
+            </section>
+
+            <!-- USP section -->
+            <section class="usp row" aria-label="Lợi ích khi mua sắm tại Duckcute Shop">
+                <h2 class="usp-heading">Lợi ích khi mua hàng</h2>
+                <div class="usp-content">
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean_1.png" alt="Giao hàng nhanh">
+                        <h3 class="usp-item__title">Giao hàng nhanh</h3>
+                        <p class="usp-item__desc">Sản phẩm được giao tận nơi trong thời gian ngắn</p>
+                    </article>
+
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean_2.png" alt="Thanh toán an toàn">
+                        <h3 class="usp-item__title">Thanh toán an toàn</h3>
+                        <p class="usp-item__desc">Nhiều phương thức bảo mật, tiện lợi và an toàn</p>
+                    </article>
+
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean_3.png" alt="Ưu đãi hấp dẫn">
+                        <h3 class="usp-item__title">Ưu đãi hấp dẫn</h3>
+                        <p class="usp-item__desc">Luôn có chương trình giảm giá đặc biệt cho bạn</p>
+                    </article>
+
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean2_4.png" alt="Hỗ trợ 24/7">
+                        <h3 class="usp-item__title">Hỗ trợ 24/7</h3>
+                        <p class="usp-item__desc">Đội ngũ CSKH sẵn sàng giải đáp bất cứ lúc nào</p>
+                    </article>
+
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean2_5.png" alt="Sản phẩm thân thiện">
+                        <h3 class="usp-item__title">Sản phẩm thân thiện</h3>
+                        <p class="usp-item__desc">Nguyên liệu an toàn, bảo vệ môi trường</p>
+                    </article>
+
+                    <article class="usp-item xxl-3 xl-3 l-3 m-5 c-5">
+                        <img class="usp-item__img" src="./assets/img/content/home/USP-item/icon_clean2_6.png" alt="Chất lượng đảm bảo">
+                        <h3 class="usp-item__title">Chất lượng đảm bảo</h3>
+                        <p class="usp-item__desc">Cam kết hàng chính hãng với chất lượng tốt nhất</p>
+                    </article>
+                </div>
+            </section>
+            <!-- Promo Banner -->
+            <section class="promo-banner row" aria-label="Ưu đãi cho khách hàng mới">
+                <div class="promo-banner__content">
+                    <h2 class="promo-banner__title">Ưu đãi cho khách hàng mới </h2>
+                    <p class="promo-banner__desc">
+                    Nhận ngay <strong>2 sản phẩm miễn phí</strong> khi mua hàng lần đầu tại Duckcute Shop
+                    </p>
+                    <a href="./products.html" class="promo-banner__btn">Mua Ngay</a>
+                </div>
+            </section>
+
+            <!-- Brand Trust -->
+            <section class="brand-trust row" aria-label="Đối tác thương hiệu">
+            <div class="brand-trust__container">
+                <h2 class="brand-trust__heading">Đối tác tin cậy</h2>
+                <p class="brand-trust__desc">Duckcute Shop tự hào là đối tác chính hãng của Bell Đức</p>
+
+                <div class="brand-trust__main">
+                <img src="./assets/img/content/home/brandTrust/ChatGPT Image 10_04_15 4 thg 9, 2025.png" alt="Bell Đức" class="brand-trust__logo main-logo" />
+                </div>
+
+                <div class="brand-trust__list">
+                <img src="./assets/img/brands/partner1.png" alt="Thương hiệu A" class="brand-trust__logo" />
+                <img src="./assets/img/brands/partner2.png" alt="Thương hiệu B" class="brand-trust__logo" />
+                <img src="./assets/img/brands/partner3.png" alt="Thương hiệu C" class="brand-trust__logo" />
+                </div>
+            </div>
+            </section>
+             
+            <!-- Certificates -->
+
+            <section class="certificates row" aria-label="Chứng chỉ của Duckcute Shop">
+                <div class="certificates__container">
+                    <h2 class="certificates__heading">Chứng chỉ</h2>
+
+                    <div class="certificates__slideshow">
+                        <div class="cert-slide fade">
+                            <img src="./assets/img/content/home/certificate/ISO-45001.jpg" alt="Chứng chỉ 1">
+                        </div>
+                        <div class="cert-slide fade">
+                            <img src="./assets/img/content/home/certificate/HACCP.jpg" alt="Chứng chỉ 2">
+                        </div>
+                        <div class="cert-slide fade">
+                            <img src="./assets/img/content/home/certificate/ISO.jpg" alt="Chứng chỉ 3">
+                        </div>
+                    </div>
+
+                    <div class="certificates__dots">
+                        <span class="cert-dot" onclick="currentCertSlide(1)"></span>
+                        <span class="cert-dot" onclick="currentCertSlide(2)"></span>
+                        <span class="cert-dot" onclick="currentCertSlide(3)"></span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+             <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <!-- Logo + giới thiệu -->
+                <div class="footer-about">
+                <h2 class="footer-logo">Duckcute Shop</h2>
+                <p class="footer-desc">
+                    Nơi mang đến cho bạn những sản phẩm dễ thương nhất với giá tốt nhất.
+                </p>
+                </div>
+
+                <!-- Liên kết nhanh -->
+                <div class="footer-links">
+                <h3 class="footer-title">Liên kết</h3>
+                <ul>
+                    <li><a href="./index.html">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="">Khuyến mãi</a></li>
+                </ul>
+                </div>
+
+                <!-- Liên hệ -->
+                <div class="footer-contact">
+                <h3 class="footer-title">Liên hệ</h3>
+                <div class="footer-contact">
+                    <p><a href="mailto:contact@duckcute.shop">Email: contact@duckcute.shop</a></p>
+                    <p><a href="tel:+84123456789">Hotline: +84 123 456 789</a></p>
+                    <p class="footer-note">⚠️ Shop chỉ nhận ship trong khuôn viên Đại học Bách Khoa Hà Nội</p>        
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Bản quyền -->
+            <div class="footer-bottom">
+                <p>© 2025 Duckcute Shop. All rights reserved.</p>
+            </div>
+        </footer>  
+    </div>
+        <!-- Modal -->
+    <div class="modal">
+        <div class="modal__overlay">
+        </div>
+        <div class="modal__body">
+            <!-- Authen form -->    
+                <!-- Login Form -->
+                <div class="auth-form">
+                    <div class="auth-form__container">
+
+                            <div class="auth-form__header">
+                                <h3 class="auth-form__heading">Đăng nhập</h3>
+                                <span class="auth-form__sbtn">Đăng ký</span>
+                            </div>
+                            <div class="auth-form__form">
+                                <div class="auth-form__group">
+                                    <input type="text" class="auth-form__input" placeholder="Nhập tên đăng nhập: ">
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="text" class="auth-form__input" placeholder="Nhập mật khẩu: ">
+                                </div>  
+                            </div>
+                        
+                        <div class="auth-form__help">
+                            <a href="" class="auth-form__help-link">
+                                Quên mật khẩu？
+                            </a>
+                        </div>
+
+                        <div class="auth-form__controls">
+                            <button class="btn ">TRỞ LẠI</button>
+                            <button class="btn btn--primary ">ĐĂNG NHẬP </button>
+                        </div>
+                    </div>
+
+                    <div class="auth-form__socials">
+                        <a href="" class="btn btn--with-icon fb-btn">
+                            <i class="ti-facebook"></i>
+                            Kết nối với Facebook
+                        </a>
+                        <a href="" class="btn btn--with-icon gg-btn">
+                            <i class="ti-google"></i>
+                            Kết nối với Google
+                        </a>
+                    </div>
+
+                </div>
+                <!-- Register Form -->
+                 <div class="auth-form">
+                    <div class="auth-form__container">
+
+                            <div class="auth-form__header">
+                                <h3 class="auth-form__heading">Đăng ký</h3>
+                                <span class="auth-form__sbtn">Đăng nhập</span>
+                            </div>
+                            <div class="auth-form__form">
+                                <div class="auth-form__group">
+                                    <input type="text" class="auth-form__input" placeholder="Nhập tên đăng nhập: ">
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="text" class="auth-form__input" placeholder="Nhập mật khẩu: ">
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="text" class="auth-form__input" placeholder="Nhập lại mật khẩu: ">
+                                </div>
+                            </div>
+                        
+                        <div class="auth-form__aside">
+                            <p class="auth-form__policy-text">
+                                Bằng việc đăng ký, bạn đã đồng ý với Duckcute Shop về
+                                <a href="" class="authen-form__text-link">Điều khoản dịch vụ</a>
+                                &
+                                <a href="" class="authen-form__text-link">Chính sách bảo mật</a>
+                            </p>
+                        </div>
+
+                        <div class="auth-form__controls">
+                            <button class="btn">TRỞ LẠI</button>
+                            <button class="btn btn--primary ">ĐĂNG KÝ</button>
+                        </div>
+                    </div>
+
+                    <div class="auth-form__socials">
+                        <a href="" class="btn btn--with-icon fb-btn">
+                            <i class="ti-facebook"></i>
+                            Kết nối với Facebook
+                        </a>
+                        <a href="" class="btn btn--with-icon gg-btn">
+                            <i class="ti-google"></i>
+                            Kết nối với Google
+                        </a>
+                    </div>
+
+                </div> 
+        </div>
+    </div>
+        <!-- JS -->
+        <script src="./assets/js/index.js"></script>
+</body>
+</html>
