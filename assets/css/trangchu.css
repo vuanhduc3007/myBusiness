@@ -6,7 +6,7 @@
 .hero {
     margin-top: var(--header-height);
     position: relative;
-    height: 100vh; /* chiếm full màn hình đầu tiên */
+    height: 50vh;
     width: 100%;
     display: flex;
     justify-content: center;
