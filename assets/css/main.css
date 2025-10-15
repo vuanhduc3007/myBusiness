@@ -1249,6 +1249,7 @@ transform: scale(1.2);
 }
 
 .home-product__item{
+    text-decoration: none;
     display: block;
     margin-left: 10px;
     margin-right: 10px;

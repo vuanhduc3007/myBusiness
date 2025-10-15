@@ -1,8 +1,11 @@
-// Chưa dùng DB, render giao diện tĩnh
+const Product = require('../models/productModel');
+
 exports.getIndex = (req, res) => {
-    res.render('index');  // views/index.ejs
+  res.render('index', { title: 'Trang chủ' });
 };
 
 exports.getProducts = (req, res) => {
-    res.render('products'); // views/products.ejs
+  Product.getAll((products) => {
+    res.render('products', { title: 'Sản phẩm', products });
+  });
 };
