@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+<link rel="stylesheet" href="/assets/css/cart-checkout.css">
+
+<div class="checkout-page" style="display: flex; justify-content: center; align-items: center; min-height: 60vh;">
+    <div class="checkout-container" style="text-align: center; max-width: 500px; width: 100%;">
+        
+        <% if (success) { %>
+            <div style="font-size: 60px; color: #10b981; margin-bottom: 20px;">
+                <i class="ti-check-box"></i>
+            </div>
+            <h2 class="page-title" style="color: #10b981; border: none; padding: 0;">Thanh toán thành công!</h2>
+            <p style="font-size: 1.6rem; color: #64748b; margin-bottom: 30px;"><%= message %></p>
+            <div style="background: #f8fafc; padding: 16px; border-radius: 8px; margin-bottom: 30px; font-size: 1.4rem;">
+                Mã đơn hàng của bạn: <strong>#<%= orderId %></strong>
+            </div>
+            <a href="/orders" class="btn btn-continue" style="width: 100%;">Xem đơn hàng</a>
+        <% } else { %>
+            <div style="font-size: 60px; color: #ef4444; margin-bottom: 20px;">
+                <i class="ti-na"></i>
+            </div>
+            <h2 class="page-title" style="color: #ef4444; border: none; padding: 0;">Giao dịch thất bại!</h2>
+            <p style="font-size: 1.6rem; color: #64748b; margin-bottom: 30px;"><%= message %></p>
+            <div style="background: #f8fafc; padding: 16px; border-radius: 8px; margin-bottom: 30px; font-size: 1.4rem;">
+                Mã đơn hàng: <strong>#<%= orderId %></strong>
+            </div>
+            <a href="/checkout" class="btn btn-checkout" style="width: 100%;">Thử lại</a>
+            <a href="/cart" class="btn btn-continue" style="width: 100%; margin-top: 12px;">Quay về giỏ hàng</a>
+        <% } %>
+
+    </div>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,248 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <link rel="icon" type="image/png" href="../assets/img/logo/duck_logo_circle_transparent.ico">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Duckcute Shop</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-    <link rel="stylesheet" href="../assets/font/icon/themify-icons/themify-icons.css">
-    <!-- link file css -->
-    <link rel="stylesheet" href="../assets/css/base.css">
-    <link rel="stylesheet" href="../assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/grid.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
-</head>
-<body>
-    <div class="app">
-        <!-- Header -->
-        <header class="header">
-            <div class="grid wide">
-                <!-- Navbar -->
-            <div class="navbar hide-on-mobile-and-tablet pt-12">
-                <ul class="navbar__list">
-                    <li class="navbar__list-item navbar__list-home"><a href="/" class="navbar__link"><i class="navbar__icon ti-home"></i>Trang chủ</a></li>
-                    <li class="navbar__list-item navbar__list-product"><a href="#" class="navbar__link">Sản phẩm</a></li>
-                    <li class="navbar__list-item navbar__list-sale "><a href="" class="navbar__link">Khuyến mãi</a></li>
-                    <li class="navbar__list-item navbar__list-social navbar-separate"><a href="" class="navbar__link">Facebook</a></li>
-                    <li class="navbar__list-item navbar__list-social "><a href="" class="navbar__link navbar__link-zalo">Zalo</a></li>
-                </ul>
-                <ul class="navbar__list">
-                    <li class="navbar__list-item navbar__list-item-notify">
-                        <a href="" class="navbar__link navbar__notify-link">
-                        Thông báo
-                        <i class="navbar__icon ti-bell"></i>
-                        </a>        
-
-                        <!-- Notification -->
-                        <div class="header__notify">
-                            <header class="header__notify-header">
-                                <h3>Thông báo mới</h3>
-                            </header>
-                            <!-- Notification List -->
-                            <ul class="header__notify-list">
-                                <li class="header__notify-item header__notify-item--unseen">
-                                    <img src="../assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
-                                    <div class="header__notify-info">
-                                        <span class="header__notify-name">
-                                            Hello 
-                                            <i class="notify-icon ti-face-smile"></i>
-                                        </span>
-                                        <span class="header__notify-description">
-                                            Chào mừng bạn đến với Duckcute Shop !
-                                        </span>
-                                    </div>
-                                </li>
-                                <li class="header__notify-item ">
-                                    <img src="../assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
-                                    <div class="header__notify-info">
-                                        <span class="header__notify-name">
-                                            Hello 
-                                            <i class="notify-icon ti-face-smile"></i>
-                                        </span>
-                                        <span class="header__notify-description">
-                                            Chào mừng bạn đến với Duckcute Shop !
-                                        </span>
-                                    </div>
-                                </li>
-                                <li class="header__notify-item ">
-                                    <img src="../assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
-                                    <div class="header__notify-info">
-                                        <span class="header__notify-name">
-                                            Hello 
-                                            <i class="notify-icon ti-face-smile"></i>
-                                        </span>
-                                        <span class="header__notify-description">
-                                            Chào mừng bạn đến với Duckcute Shop !
-                                        </span>
-                                    </div>
-                                </li>
-                                
-                            </ul>
-                            <footer class="header__notify-footer">
-                            <a href="" class="header__notify-footer-btn">Xem tất cả</a>
-                            </footer>
-                        </div>
-                    </li>
-
-                    <li class="navbar__list-item">
-                        <a href="" class="navbar__link">
-                            Trợ giúp
-                            <i class="navbar__icon ti-help-alt"></i>
-                        </a>
-                    </li>
-
-                    <!-- Register and Login-->
-                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__register navbar-strong navbar-separate">Đăng ký</li>
-                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__login navbar-strong">Đăng nhập</li>
-
-                    <!-- User -->
-                    <!-- <li class="navbar__list-item navbar-strong navbar__user">
-                        <a href="" class="navbar__link navbar__link-user">
-                            <img src="../assets/img/header/navbar/user/images.png" alt="Avatar" class="navbar__user-avatar">
-                            <span class="navbar__user-name">Vũ Anh Đức</span>
-                        </a>
-                        <ul class="navbar__user-menu ">
-                            <li class="navbar__user-item navbar__user-item-account">
-                                <a href="" class="navbar__user-link ">Tài khoản</a>
-                            </li>
-                            <li class="navbar__user-item">
-                                <a href="" class="navbar__user-link">Địa chỉ</a>
-                            </li>
-                            <li class="navbar__user-item">
-                                <a href="" class="navbar__user-link">Đơn hàng</a>
-                            </li>
-                            <li class="navbar__user-item navbar__user-item-exit">
-                                <a href="" class="navbar__user-link navbar__user-link-exit">Đăng xuất</a>
-                            </li>
-                        </ul>
-                    </li> -->
-                </ul>
-            </div>   
-
-            <!-- Search top -->
-            <div class="search-top">
-                <div class="header__logo">
-                    <a href="/" class="header__logo-link">
-                        <img src="../assets/img/logo/duck_logo_circle_transparent-5.png" alt="Duckcute Shop" class="header__logo-img-tablet">
-                        <img src="../assets/img/header/logo/logo_alpha_0.1.png" alt="Duckcute Shop" class="header__logo-img-pc">
-                    </a>
-                </div>
-                <!-- Search -->
-                <div class="header__search">
-                    <div class="header__search-ipwrap">
-                        <input type="text" placeholder="Nhập để tìm kiếm sản phẩm" class="header__search-input">
-                        <!-- Search history -->
-                        <div class="header__search-history">
-                            <h3 class="header__search-history__heading">
-                                Lịch sử tìm kiếm
-                            </h3>
-                            <ul class="header__search-history-list">
-                                <li class="header__search-history__item "><a href="" class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi similique fuga velit officiis ex sint eum tempore labore voluptatem blanditiis nesciunt, qui quas veniam ullam, a, unde sed laboriosam. Officia consectetur aperiam blanditiis amet placeat explicabo voluptatum, necessitatibus natus neque, itaque vitae nobis, nam accusamus. Quasi voluptate excepturi culpa quidem!</a></li>
-                                <li class="header__search-history__item"><a href="" class="">tẩy rửa</a></li>
-                                <li class="header__search-history__item"><a href="" class="">lau sàn</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="header__search-icon">
-                        <i class="ti-search"></i>
-                    </div>
-                </div>
-                <!-- Cart -->
-                <div class="header__cart">
-                    <i class="ti-shopping-cart"></i>
-                    <span class="header__cart-notice">3</span>
-                    <div class="header__cart-container">
-                        <!-- Cart Empty -->
-                    <!-- <div class="header__cart-list header__cart-empty">
-                        <img src="../assets/img/header/cart_empty/790074dd-7964-4889-b733-309ce87bdc41.png" alt="Giỏ hàng trống" class="cart-empty__img">
-                        <div class="header__cart-empty-comment">Giỏ hàng trống</div>
-                    </div> -->
-
-                    <!-- Cart Filled -->
-                     <div class="header__cart-list header__cart-list-filled">
-                        <div class="header__cart-list-filled__comment">Sản phẩm đã thêm</div>
-                            <ul class="header__cart-list-filled">
-                                <li class="header__cart-filled__item">
-                                    <img src="../assets/img/header/cart/cart_filled/Nuoc-giat-HHPN.png" alt="Ảnh sản phẩm" class="header__cart-filled__img">
-                                    <div class="header__cart-filled___info">
-                                        <div class="header__cart-filled__head">
-                                                <h5 class="header__cart-filled__name">Nước giặt bellduc</h5>
-                                                <div class="header__cart-filled__span">
-                                                    <span class="header__cart-filled__price">200.000đ</span>
-                                                    <span class="header__cart-filled__multiply">x</span>
-                                                    <span class="header__cart-filled__quantity">2</span>
-                                                </div>
-                                        </div>
-                                        <div class="header__cart-filled__body">
-                                            <span class="header__cart-filled__description">
-                                                Nước giặt thương hiệu bell đức chính hãng giá rẻ dành cho học sinh
-                                            </span>
-                                            <span class="header__cart-filled__delete">Xóa</span>
-                                        </div>
-                                    </div>
-                                </li>
-                            </ul>
-                            <button class="btn cart-button">Xem giỏ hàng</button>
-                    </div>
-                    </div>
-                </div>
-                <!-- Category-for-mobile-and-tablet -->
-                <div class="mobile-category">
-                        <i class="fa fa-bars"></i>
-
-                    <ul class="mobile-category-list">
-                            <li href="" class="category-item category-item--active">
-                                <a href="" class="category-item__link">Nước giặt</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Bột giặt</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Viên giặt</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Xả vải</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Lau sàn</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Tẩy toilet</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Rửa chén</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Sữa tắm & Dầu gội</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Tẩy cổ áo</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Sáp thơm</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Xịt phòng</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Lau kính</a>
-                            </li>
-                            <li href="" class="category-item">
-                                <a href="" class="category-item__link">Nước hoa</a>
-                            </li>
-                        </ul>
-                </div>
-                    
-            </div> 
-            </div>
-        </header>
+<%- include('partials/header', { title: 'Sản phẩm', extraCSS: [] }) %>
 
         <!-- Content -->
         <div class="container">
@@ -256,45 +12,27 @@
                             Danh mục
                         </h3>
                         <ul class="category-list">
-                            <li class="category-item category-item--active">
-                                <a href="" class="category-item__link">Nước giặt</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Bột giặt</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Viên giặt</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Xả vải</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Lau sàn</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Tẩy toilet</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Rửa chén</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Sữa tắm & Dầu gội</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Tẩy cổ áo</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Sáp thơm</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Xịt phòng</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Lau kính</a>
-                            </li>
-                            <li class="category-item">
-                                <a href="" class="category-item__link">Nước hoa</a>
-                            </li>
+                            <% if (typeof categories !== 'undefined' && categories) { %>
+                                <% categories.forEach(function(cat, index) { %>
+                                <li class="category-item<%= (typeof currentCategory !== 'undefined' && currentCategory === cat.slug) ? ' category-item--active' : (index === 0 && typeof currentCategory === 'undefined' ? ' category-item--active' : '') %>">
+                                    <a href="/products?category=<%= cat.slug %>" class="category-item__link"><%= cat.name %></a>
+                                </li>
+                                <% }); %>
+                            <% } else { %>
+                                <li class="category-item category-item--active"><a href="/products?category=nuoc-giat" class="category-item__link">Nước giặt</a></li>
+                                <li class="category-item"><a href="/products?category=bot-giat" class="category-item__link">Bột giặt</a></li>
+                                <li class="category-item"><a href="/products?category=vien-giat" class="category-item__link">Viên giặt</a></li>
+                                <li class="category-item"><a href="/products?category=xa-vai" class="category-item__link">Xả vải</a></li>
+                                <li class="category-item"><a href="/products?category=lau-san" class="category-item__link">Lau sàn</a></li>
+                                <li class="category-item"><a href="/products?category=tay-toilet" class="category-item__link">Tẩy toilet</a></li>
+                                <li class="category-item"><a href="/products?category=rua-chen" class="category-item__link">Rửa chén</a></li>
+                                <li class="category-item"><a href="/products?category=sua-tam-dau-goi" class="category-item__link">Sữa tắm & Dầu gội</a></li>
+                                <li class="category-item"><a href="/products?category=tay-co-ao" class="category-item__link">Tẩy cổ áo</a></li>
+                                <li class="category-item"><a href="/products?category=sap-thom" class="category-item__link">Sáp thơm</a></li>
+                                <li class="category-item"><a href="/products?category=xit-phong" class="category-item__link">Xịt phòng</a></li>
+                                <li class="category-item"><a href="/products?category=lau-kinh" class="category-item__link">Lau kính</a></li>
+                                <li class="category-item"><a href="/products?category=nuoc-hoa" class="category-item__link">Nước hoa</a></li>
+                            <% } %>
                         </ul>
                     </nav>
                 </div>
@@ -304,21 +42,21 @@
                     <!-- Main Filter -->
                     <div class="home-filter ">
                         <span class="home-filter__label">Sắp xếp theo</span>
-                        <button class="btn btn-filter btn-filter--active">Phổ biến</button>
-                        <button class="btn btn-filter">Mới nhất</button>
-                        <button class="btn btn-filter">Bán chạy</button>
+                        <a href="/products?<%= typeof currentCategory !== 'undefined' && currentCategory ? 'category=' + currentCategory + '&' : '' %>sort=popular" class="btn btn-filter<%= typeof currentSort === 'undefined' || currentSort === 'popular' ? ' btn-filter--active' : '' %>">Phổ biến</a>
+                        <a href="/products?<%= typeof currentCategory !== 'undefined' && currentCategory ? 'category=' + currentCategory + '&' : '' %>sort=newest" class="btn btn-filter<%= typeof currentSort !== 'undefined' && currentSort === 'newest' ? ' btn-filter--active' : '' %>">Mới nhất</a>
+                        <a href="/products?<%= typeof currentCategory !== 'undefined' && currentCategory ? 'category=' + currentCategory + '&' : '' %>sort=bestselling" class="btn btn-filter<%= typeof currentSort !== 'undefined' && currentSort === 'bestselling' ? ' btn-filter--active' : '' %>">Bán chạy</a>
                         <div class="select-input btn btn-filter">
                             <span class="select-input__label">Giá</span>
                             <i class="ti-angle-down"></i>
                             <ul class="select-input__list">
                                 <li class="select-input__item"> 
-                                    <a href="" class="select-input__link">
+                                    <a href="/products?<%= typeof currentCategory !== 'undefined' && currentCategory ? 'category=' + currentCategory + '&' : '' %>sort=price_asc" class="select-input__link">
                                         <div class="select-input__link-des hide-on-mobile-and-tablet" style="margin-right: 4px;">Tăng</div> 
                                         <i class="ti-stats-up"></i>
                                     </a>
                                 </li>
                                 <li class="select-input__item">
-                                    <a href="" class="select-input__link">
+                                    <a href="/products?<%= typeof currentCategory !== 'undefined' && currentCategory ? 'category=' + currentCategory + '&' : '' %>sort=price_desc" class="select-input__link">
                                         <div class="select-input__link-des hide-on-mobile-and-tablet" style="margin-right: 4px;" >Giảm </div> 
                                         <i class="ti-stats-down"></i>
                                     </a>
@@ -327,26 +65,39 @@
                         </div>
                         <div class="home-filter__page hide-on-mobile-and-tablet">
                             <span class="home-filter__page-num">
-                                <span class="home-filter__page-num--current">1</span>
+                                <span class="home-filter__page-num--current"><%= typeof currentPage !== 'undefined' ? currentPage : 1 %></span>
                                 /
-                                <span class="home-filter__page--max">14</span>
+                                <span class="home-filter__page--max"><%= typeof totalPages !== 'undefined' ? totalPages : 1 %></span>
                             </span>
                             <div class="home-filter__page-control">
-                                <a href="" class="page-btn page-control__left page-control--disabled">
+                                <% if (typeof currentPage !== 'undefined' && currentPage > 1) { %>
+                                <a href="/products?page=<%= currentPage - 1 %><%= typeof currentCategory !== 'undefined' && currentCategory ? '&category=' + currentCategory : '' %><%= typeof currentSort !== 'undefined' && currentSort ? '&sort=' + currentSort : '' %>" class="page-btn page-control__left">
                                     <i class="ti-angle-left"></i>
                                 </a>
-                                <a href="" class="page-btn page-control__right">
+                                <% } else { %>
+                                <a href="#" class="page-btn page-control__left page-control--disabled">
+                                    <i class="ti-angle-left"></i>
+                                </a>
+                                <% } %>
+                                <% if (typeof currentPage !== 'undefined' && typeof totalPages !== 'undefined' && currentPage < totalPages) { %>
+                                <a href="/products?page=<%= currentPage + 1 %><%= typeof currentCategory !== 'undefined' && currentCategory ? '&category=' + currentCategory : '' %><%= typeof currentSort !== 'undefined' && currentSort ? '&sort=' + currentSort : '' %>" class="page-btn page-control__right">
                                     <i class="ti-angle-right"></i>
                                 </a>
+                                <% } else { %>
+                                <a href="#" class="page-btn page-control__right page-control--disabled">
+                                    <i class="ti-angle-right"></i>
+                                </a>
+                                <% } %>
                             </div>
                         </div>
                     </div>
-                    <!-- Home-procduct -->
+                    <!-- Home-product -->
                     <div class="home-product">
                         <div class="row mb-20">
+                            <% if (typeof products !== 'undefined' && products && products.length > 0) { %>
                             <% products.forEach(p => { %>
                                 <div class="c-6 m-4 l-3 xl-3 xxl-24 col">
-                                <a class="home-product__item" href="#">
+                                <a class="home-product__item" href="/products/<%= p.id %>">
                                     <div class="home-product__item__img" 
                                     style="background-image: url(/assets/img/products/<%= p.product_image %>);">
                                     </div>
@@ -360,20 +111,23 @@
                                     
                                     </div>
                                     <div class="home-product__item__action">
-                                        <span class="home-product__item__action--fav home-product__item__action--fav--active">
+                                        <span class="home-product__item__action--fav">
                                             <i class="fa-regular fa-heart"></i>
                                         </span>
                                         <div class="home-product__item__action--rate">
-                                            <i class="fa-solid fa-star star-yellow"></i>
-                                            <i class="fa-solid fa-star star-yellow"></i>
-                                            <i class="fa-solid fa-star star-yellow"></i>
-                                            <i class="fa-solid fa-star"></i>
-                                            <i class="fa-solid fa-star"></i>
+                                            <% const rating = p.rating || 0; %>
+                                            <% for (let i = 1; i <= 5; i++) { %>
+                                                <% if (i <= Math.round(rating)) { %>
+                                                    <i class="fa-solid fa-star star-yellow"></i>
+                                                <% } else { %>
+                                                    <i class="fa-solid fa-star"></i>
+                                                <% } %>
+                                            <% } %>
                                         </div>
                                     </div>
                                     <div class="home-product__item__footer">
-                                        <span class="home-product__item__footer__band">Bell Đức</span>
-                                        <span class="home-product__item__footer__origin">Việt Nam</span>
+                                        <span class="home-product__item__footer__band"><%= p.brand || 'Bell Đức' %></span>
+                                        <span class="home-product__item__footer__origin"><%= p.origin || 'Việt Nam' %></span>
                                     </div>
                                     <div class="home-product__item__sale-tag">
                                         <div class="home-product__item__sale-tag__percent">
@@ -387,164 +141,44 @@
                                 </a>
                             </div>
                             <% }) %>
+                            <% } else { %>
+                            <div style="text-align: center; padding: 40px; color: #94a3b8; width: 100%;">
+                                <i class="fa-solid fa-box-open" style="font-size: 48px; margin-bottom: 16px;"></i>
+                                <p style="font-size: 16px;">Không tìm thấy sản phẩm nào</p>
+                            </div>
+                            <% } %>
                         </div>
                         <!-- Pagination -->
+                        <% if (typeof totalPages !== 'undefined' && totalPages > 1) { %>
                         <ul class="home-product__pagination">
-                            <li class="home-product__pagination-item home-product__pagination-arrow">&laquo;</li>
-                            <li class="home-product__pagination-item home-product__pagination-item--active">1</li>
-                            <li class="home-product__pagination-item">2</li>
-                            <li class="home-product__pagination-item">3</li>
-                            <li class="home-product__pagination-item">4</li>
-                            <li class="home-product__pagination-item home-product__pagination-arrow">&raquo;</li>
+                            <% if (typeof currentPage !== 'undefined' && currentPage > 1) { %>
+                            <li class="home-product__pagination-item home-product__pagination-arrow">
+                                <a href="/products?page=<%= currentPage - 1 %><%= typeof currentCategory !== 'undefined' && currentCategory ? '&category=' + currentCategory : '' %><%= typeof currentSort !== 'undefined' && currentSort ? '&sort=' + currentSort : '' %>">&laquo;</a>
+                            </li>
+                            <% } %>
+                            <% for (let i = 1; i <= totalPages; i++) { %>
+                            <li class="home-product__pagination-item<%= (typeof currentPage !== 'undefined' && currentPage === i) ? ' home-product__pagination-item--active' : '' %>">
+                                <a href="/products?page=<%= i %><%= typeof currentCategory !== 'undefined' && currentCategory ? '&category=' + currentCategory : '' %><%= typeof currentSort !== 'undefined' && currentSort ? '&sort=' + currentSort : '' %>"><%= i %></a>
+                            </li>
+                            <% } %>
+                            <% if (typeof currentPage !== 'undefined' && currentPage < totalPages) { %>
+                            <li class="home-product__pagination-item home-product__pagination-arrow">
+                                <a href="/products?page=<%= currentPage + 1 %><%= typeof currentCategory !== 'undefined' && currentCategory ? '&category=' + currentCategory : '' %><%= typeof currentSort !== 'undefined' && currentSort ? '&sort=' + currentSort : '' %>">&raquo;</a>
+                            </li>
+                            <% } %>
                         </ul>
+                        <% } %>
                     </div>
                 </div>
             </div>
             </div>
         </div>
 
-<!-- Footer -->
-        <footer class="footer">
-            <div class="footer-container">
-                <!-- Logo + giới thiệu -->
-                <div class="footer-about">
-                <h2 class="footer-logo">Duckcute Shop</h2>
-                <p class="footer-desc">
-                    Nơi mang đến cho bạn những sản phẩm dễ thương nhất với giá tốt nhất.
-                </p>
-                </div>
-
-                <!-- Liên kết nhanh -->
-                <div class="footer-links">
-                <h3 class="footer-title">Liên kết</h3>
-                <ul>
-                    <li><a href="/">Trang chủ</a></li>
-                    <li><a href="#">Sản phẩm</a></li>
-                    <li><a href="">Khuyến mãi</a></li>
-                </ul>
-                </div>
-
-                <!-- Liên hệ -->
-                <div class="footer-contact">
-                <h3 class="footer-title">Liên hệ</h3>
-                <div class="footer-contact">
-                    <p><a href="mailto:contact@duckcute.shop">Email: contact@duckcute.shop</a></p>
-                    <p><a href="tel:+84123456789">Hotline: +84 123 456 789</a></p>
-                    <p class="footer-note">⚠️ Shop chỉ nhận ship trong khuôn viên Đại học Bách Khoa Hà Nội</p>        
-                </div>
-                <div class="footer-social">
-                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-                </div>
-            </div>
-
-            <!-- Bản quyền -->
-            <div class="footer-bottom">
-                <p>© 2025 Duckcute Shop. All rights reserved.</p>
-            </div>
-        </footer>  
-        </div>
-
-    <!-- Modal -->
-    <div class="modal">
-        <div class="modal__overlay">
-        </div>
-        <div class="modal__body">
-            <!-- Authen form -->    
-                <!-- Login Form -->
-                <div class="auth-form">
-                    <div class="auth-form__container">
-
-                            <div class="auth-form__header">
-                                <h3 class="auth-form__heading">Đăng nhập</h3>
-                                <span class="auth-form__sbtn">Đăng ký</span>
-                            </div>
-                            <div class="auth-form__form">
-                                <div class="auth-form__group">
-                                    <input type="text" class="auth-form__input" placeholder="Nhập tên đăng nhập: ">
-                                </div>
-                                <div class="auth-form__group">
-                                    <input type="text" class="auth-form__input" placeholder="Nhập mật khẩu: ">
-                                </div>  
-                            </div>
-                        
-                        <div class="auth-form__help">
-                            <a href="" class="auth-form__help-link">
-                                Quên mật khẩu？
-                            </a>
-                        </div>
-
-                        <div class="auth-form__controls">
-                            <button class="btn ">TRỞ LẠI</button>
-                            <button class="btn btn--primary ">ĐĂNG NHẬP </button>
-                        </div>
-                    </div>
-
-                    <div class="auth-form__socials">
-                        <a href="" class="btn btn--with-icon fb-btn">
-                            <i class="ti-facebook"></i>
-                            Kết nối với Facebook
-                        </a>
-                        <a href="" class="btn btn--with-icon gg-btn">
-                            <i class="ti-google"></i>
-                            Kết nối với Google
-                        </a>
-                    </div>
-
-                </div>
-                <!-- Register Form -->
-                 <div class="auth-form">
-                    <div class="auth-form__container">
-
-                            <div class="auth-form__header">
-                                <h3 class="auth-form__heading">Đăng ký</h3>
-                                <span class="auth-form__sbtn">Đăng nhập</span>
-                            </div>
-                            <div class="auth-form__form">
-                                <div class="auth-form__group">
-                                    <input type="text" class="auth-form__input" placeholder="Nhập tên đăng nhập: ">
-                                </div>
-                                <div class="auth-form__group">
-                                    <input type="text" class="auth-form__input" placeholder="Nhập mật khẩu: ">
-                                </div>
-                                <div class="auth-form__group">
-                                    <input type="text" class="auth-form__input" placeholder="Nhập lại mật khẩu: ">
-                                </div>
-                            </div>
-                        
-                        <div class="auth-form__aside">
-                            <p class="auth-form__policy-text">
-                                Bằng việc đăng ký, bạn đã đồng ý với Duckcute Shop về
-                                <a href="" class="authen-form__text-link">Điều khoản dịch vụ</a>
-                                &
-                                <a href="" class="authen-form__text-link">Chính sách bảo mật</a>
-                            </p>
-                        </div>
-
-                        <div class="auth-form__controls">
-                            <button class="btn">TRỞ LẠI</button>
-                            <button class="btn btn--primary ">ĐĂNG KÝ</button>
-                        </div>
-                    </div>
-
-                    <div class="auth-form__socials">
-                        <a href="" class="btn btn--with-icon fb-btn">
-                            <i class="ti-facebook"></i>
-                            Kết nối với Facebook
-                        </a>
-                        <a href="" class="btn btn--with-icon gg-btn">
-                            <i class="ti-google"></i>
-                            Kết nối với Google
-                        </a>
-                    </div>
-
-                </div> 
-        </div>
+<%- include('partials/footer') %>
     </div>
+<%- include('partials/auth-modal') %>
     <!-- JS -->
-     <script src="../assets/js/index.js"></script>
-     <script src="../assets/js/product.js"></script>
+    <script src="/assets/js/index.js"></script>
+    <script src="/assets/js/product.js"></script>
 </body>
 </html>

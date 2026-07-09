@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <link rel="icon" type="image/png" href="/assets/img/logo/duck_logo_circle_transparent.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Duckcute Shop - Cửa hàng giặt sấy sinh viên và bán lẻ mỹ phẩm, đồ gia dụng tiện ích.">
+    <meta name="keywords" content="Duckcute, giặt sấy, mỹ phẩm, đồ gia dụng, sinh viên">
+    <meta name="author" content="Duckcute Shop">
+    <title><%= typeof title !== 'undefined' ? title + ' | ' : '' %>Duckcute Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="/assets/font/icon/themify-icons/themify-icons.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/grid.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    <% if (typeof extraCSS !== 'undefined' && extraCSS) { %>
+        <% extraCSS.forEach(function(css) { %>
+            <link rel="stylesheet" href="<%= css %>">
+        <% }); %>
+    <% } %>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="grid wide">
+                <!-- Navbar -->
+            <div class="navbar hide-on-mobile-and-tablet pt-12">
+                <ul class="navbar__list">
+                    <li class="navbar__list-item navbar__list-home"><a href="/" class="navbar__link"><i class="navbar__icon ti-home"></i>Trang chủ</a></li>
+                    <li class="navbar__list-item navbar__list-product"><a href="/products" class="navbar__link">Sản phẩm</a></li>
+                    <li class="navbar__list-item navbar__list-sale "><a href="/promotions" class="navbar__link">Khuyến mãi</a></li>
+                    <li class="navbar__list-item navbar__list-social navbar-separate"><a href="#" class="navbar__link">Facebook</a></li>
+                    <li class="navbar__list-item navbar__list-social "><a href="#" class="navbar__link navbar__link-zalo">Zalo</a></li>
+                </ul>
+                <ul class="navbar__list">
+                    <li class="navbar__list-item navbar__list-item-notify">
+                        <a href="#" class="navbar__link navbar__notify-link">
+                        Thông báo
+                        <i class="navbar__icon ti-bell"></i>
+                        </a>        
+
+                        <!-- Notification -->
+                        <div class="header__notify">
+                            <header class="header__notify-header">
+                                <h3>Thông báo mới</h3>
+                            </header>
+                            <ul class="header__notify-list">
+                                <li class="header__notify-item header__notify-item--unseen">
+                                    <img src="/assets/img/header/navbar/notification/madison-oren-uGP_6CAD-14-unsplash.jpg" alt="thông báo mới" class="header__notify-img">
+                                    <div class="header__notify-info">
+                                        <span class="header__notify-name">
+                                            Hello 
+                                            <i class="notify-icon ti-face-smile"></i>
+                                        </span>
+                                        <span class="header__notify-description">
+                                            Chào mừng bạn đến với Duckcute Shop !
+                                        </span>
+                                    </div>
+                                </li>
+                            </ul>
+                            <footer class="header__notify-footer">
+                            <a href="#" class="header__notify-footer-btn">Xem tất cả</a>
+                            </footer>
+                        </div>
+                    </li>
+
+                    <li class="navbar__list-item">
+                        <a href="#" class="navbar__link">
+                            Trợ giúp
+                            <i class="navbar__icon ti-help-alt"></i>
+                        </a>
+                    </li>
+
+                    <% if (user) { %>
+                    <!-- User logged in -->
+                    <li class="navbar__list-item navbar-strong navbar__user">
+                        <a href="#" class="navbar__link navbar__link-user">
+                            <img src="/assets/img/header/navbar/user/images.png" alt="Avatar" class="navbar__user-avatar">
+                            <span class="navbar__user-name"><%= user.full_name || user.username %></span>
+                        </a>
+                        <ul class="navbar__user-menu ">
+                            <% if (user.role === 'admin') { %>
+                            <li class="navbar__user-item navbar__user-item-account">
+                                <a href="/admin" class="navbar__user-link" style="color: var(--primary-color); font-weight: bold;">
+                                    <i class="ti-dashboard" style="margin-right: 8px;"></i>Trang Quản Trị
+                                </a>
+                            </li>
+                            <% } %>
+                            <li class="navbar__user-item navbar__user-item-account">
+                                <a href="/account" class="navbar__user-link ">Tài khoản</a>
+                            </li>
+                            <li class="navbar__user-item">
+                                <a href="/orders" class="navbar__user-link">Đơn hàng</a>
+                            </li>
+                            <li class="navbar__user-item navbar__user-item-exit">
+                                <a href="/auth/logout" class="navbar__user-link navbar__user-link-exit">Đăng xuất</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <% } else { %>
+                    <!-- Not logged in -->
+                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__register navbar-strong navbar-separate">Đăng ký</li>
+                    <li class="navbar__list-item navbar__list-item__log-res navbar__list-item__login navbar-strong">Đăng nhập</li>
+                    <% } %>
+                </ul>
+            </div>   
+
+            <!-- Search top -->
+            <div class="search-top">
+                <div class="header__logo">
+                    <a href="/" class="header__logo-link">
+                        <img src="/assets/img/logo/duck_logo_circle_transparent-5.png" alt="Duckcute Shop" class="header__logo-img-tablet">
+                        <img src="/assets/img/header/logo/logo_alpha_0.1.png" alt="Duckcute Shop" class="header__logo-img-pc">
+                    </a>
+                </div>
+                <!-- Search -->
+                <form action="/products" method="GET" class="header__search">
+                    <div class="header__search-ipwrap">
+                        <input type="text" name="search" placeholder="Nhập để tìm kiếm sản phẩm" class="header__search-input" value="<%= typeof searchQuery !== 'undefined' ? searchQuery : '' %>">
+                        <!-- Search history -->
+                        <div class="header__search-history">
+                            <h3 class="header__search-history__heading">
+                                Lịch sử tìm kiếm
+                            </h3>
+                            <ul class="header__search-history-list"></ul>
+                        </div>
+                    </div>
+                    <button type="submit" class="header__search-icon">
+                        <i class="ti-search"></i>
+                    </button>
+                </form>
+                <!-- Cart -->
+                <div class="header__cart">
+                    <a href="/cart" style="color: inherit; text-decoration: none;">
+                        <i class="ti-shopping-cart"></i>
+                        <span class="header__cart-notice"><%= typeof cartCount !== 'undefined' ? cartCount : 0 %></span>
+                    </a>
+                    <div class="header__cart-container">
+                        <% if (typeof cartItems !== 'undefined' && cartItems && cartItems.length > 0) { %>
+                        <!-- Cart Filled -->
+                        <div class="header__cart-list header__cart-list-filled">
+                            <div class="header__cart-list-filled__comment">Sản phẩm đã thêm</div>
+                                <ul class="header__cart-list-filled">
+                                    <% cartItems.slice(0, 5).forEach(function(item) { %>
+                                    <li class="header__cart-filled__item">
+                                        <img src="/assets/img/products/<%= item.product_image %>" alt="<%= item.ProductName %>" class="header__cart-filled__img">
+                                        <div class="header__cart-filled___info">
+                                            <div class="header__cart-filled__head">
+                                                    <h5 class="header__cart-filled__name"><%= item.ProductName %></h5>
+                                                    <div class="header__cart-filled__span">
+                                                        <span class="header__cart-filled__price"><%= (item.SalesPrice || 0).toLocaleString() %>đ</span>
+                                                        <span class="header__cart-filled__multiply">x</span>
+                                                        <span class="header__cart-filled__quantity"><%= item.quantity %></span>
+                                                    </div>
+                                            </div>
+                                            <div class="header__cart-filled__body">
+                                                <span class="header__cart-filled__description">
+                                                    <%= item.ProductName %>
+                                                </span>
+                                                <span class="header__cart-filled__delete" data-id="<%= item.product_id %>">Xóa</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <% }); %>
+                                </ul>
+                                <a href="/cart" class="btn cart-button">Xem giỏ hàng</a>
+                        </div>
+                        <% } else { %>
+                        <!-- Cart Empty -->
+                        <div class="header__cart-list header__cart-empty">
+                            <img src="/assets/img/header/cart_empty/790074dd-7964-4889-b733-309ce87bdc41.png" alt="Giỏ hàng trống" class="cart-empty__img">
+                            <div class="header__cart-empty-comment">Giỏ hàng trống</div>
+                        </div>
+                        <% } %>
+                    </div>
+                </div>
+                <!-- Category-for-mobile-and-tablet -->
+                <div class="mobile-category">
+                        <i class="fa fa-bars"></i>
+                    <ul class="mobile-category-list">
+                        <% if (typeof categories !== 'undefined' && categories) { %>
+                            <% categories.forEach(function(cat, index) { %>
+                            <li class="category-item<%= index === 0 ? ' category-item--active' : '' %>">
+                                <a href="/products?category=<%= cat.slug %>" class="category-item__link"><%= cat.name %></a>
+                            </li>
+                            <% }); %>
+                        <% } else { %>
+                            <li class="category-item category-item--active"><a href="/products?category=nuoc-giat" class="category-item__link">Nước giặt</a></li>
+                            <li class="category-item"><a href="/products?category=bot-giat" class="category-item__link">Bột giặt</a></li>
+                            <li class="category-item"><a href="/products?category=vien-giat" class="category-item__link">Viên giặt</a></li>
+                            <li class="category-item"><a href="/products?category=xa-vai" class="category-item__link">Xả vải</a></li>
+                            <li class="category-item"><a href="/products?category=lau-san" class="category-item__link">Lau sàn</a></li>
+                            <li class="category-item"><a href="/products?category=tay-toilet" class="category-item__link">Tẩy toilet</a></li>
+                            <li class="category-item"><a href="/products?category=rua-chen" class="category-item__link">Rửa chén</a></li>
+                            <li class="category-item"><a href="/products?category=sua-tam-dau-goi" class="category-item__link">Sữa tắm & Dầu gội</a></li>
+                            <li class="category-item"><a href="/products?category=tay-co-ao" class="category-item__link">Tẩy cổ áo</a></li>
+                            <li class="category-item"><a href="/products?category=sap-thom" class="category-item__link">Sáp thơm</a></li>
+                            <li class="category-item"><a href="/products?category=xit-phong" class="category-item__link">Xịt phòng</a></li>
+                            <li class="category-item"><a href="/products?category=lau-kinh" class="category-item__link">Lau kính</a></li>
+                            <li class="category-item"><a href="/products?category=nuoc-hoa" class="category-item__link">Nước hoa</a></li>
+                        <% } %>
+                    </ul>
+                </div>
+                    
+            </div> 
+            </div>
+        </header>

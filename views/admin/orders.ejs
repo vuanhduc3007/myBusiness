@@ -1,0 +1,58 @@
+<%- include('partials/header') %>
+
+<div class="admin-table-container">
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>Mã ĐH</th>
+                <th>Thông tin khách hàng</th>
+                <th>Ghi chú</th>
+                <th>Tổng tiền</th>
+                <th>Trạng thái thanh toán</th>
+                <th>Trạng thái & Cập nhật</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% if (orders && orders.length > 0) { %>
+                <% orders.forEach(order => { %>
+                <tr>
+                    <td><strong>#<%= order.id %></strong><br><small style="color: #94a3b8;"><%= new Date(order.created_at).toLocaleDateString('vi-VN') %></small></td>
+                    <td>
+                        <strong><%= order.full_name %></strong><br>
+                        <i class="ti-mobile"></i> <%= order.phone %><br>
+                        <i class="ti-location-pin"></i> <%= order.address %>
+                    </td>
+                    <td style="max-width: 150px; font-size: 12px; color: #64748b;"><%= order.note || 'Không có ghi chú' %></td>
+                    <td>
+                        <strong style="color: var(--admin-danger);"><%= order.total_amount.toLocaleString() %>đ</strong><br>
+                        <small style="text-transform: uppercase;"><%= order.payment_method %></small>
+                    </td>
+                    <td>
+                        <span class="status-badge <%= order.payment_status === 'paid' ? 'paid' : order.payment_status === 'failed' ? 'failed' : 'pending' %>">
+                            <%= order.payment_status === 'paid' ? 'Đã thanh toán' : order.payment_status === 'failed' ? 'Thất bại' : 'Chưa thanh toán' %>
+                        </span>
+                    </td>
+                    <td>
+                        <form action="/admin/orders/update/<%= order.id %>" method="POST" style="display: flex; gap: 10px;">
+                            <select name="status" class="admin-form-control" style="width: auto; padding: 6px 12px;">
+                                <option value="pending" <%= order.order_status === 'pending' ? 'selected' : '' %>>Chờ xử lý</option>
+                                <option value="processing" <%= order.order_status === 'processing' ? 'selected' : '' %>>Đang chuẩn bị</option>
+                                <option value="shipped" <%= order.order_status === 'shipped' ? 'selected' : '' %>>Đang giao</option>
+                                <option value="delivered" <%= order.order_status === 'delivered' ? 'selected' : '' %>>Đã giao</option>
+                                <option value="cancelled" <%= order.order_status === 'cancelled' ? 'selected' : '' %>>Đã huỷ</option>
+                            </select>
+                            <button type="submit" class="admin-btn admin-btn-primary" style="padding: 6px 12px;">Lưu</button>
+                        </form>
+                    </td>
+                </tr>
+                <% }) %>
+            <% } else { %>
+                <tr>
+                    <td colspan="7" style="text-align: center; padding: 40px; color: #64748b;">Chưa có đơn hàng nào.</td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,185 @@
+<%- include('partials/header', { title: product.ProductName, extraCSS: ['/assets/css/product-detail.css'] }) %>
+
+        <!-- Content -->
+        <div class="container">
+            <div class="grid wide">
+                <!-- Breadcrumb -->
+                <div class="breadcrumb">
+                    <a href="/" class="breadcrumb__link">Trang chủ</a>
+                    <i class="ti-angle-right breadcrumb__separator"></i>
+                    <a href="/products" class="breadcrumb__link">Sản phẩm</a>
+                    <i class="ti-angle-right breadcrumb__separator"></i>
+                    <span class="breadcrumb__current"><%= product.ProductName %></span>
+                </div>
+
+                <div class="product-detail">
+                    <div class="grid__row">
+                        <!-- Product Image -->
+                        <div class="xxl-5 xl-5 l-5 m-12 c-12 col">
+                            <div class="product-detail__image">
+                                <img src="/assets/img/products/<%= product.product_image %>" alt="<%= product.ProductName %>" class="product-detail__img-main">
+                            </div>
+                        </div>
+
+                        <!-- Product Info -->
+                        <div class="xxl-7 xl-7 l-7 m-12 c-12 col">
+                            <div class="product-detail__info">
+                                <h1 class="product-detail__name"><%= product.ProductName %></h1>
+                                
+                                <div class="product-detail__rating">
+                                    <% const rating = product.rating || 0; %>
+                                    <% for (let i = 1; i <= 5; i++) { %>
+                                        <% if (i <= Math.round(rating)) { %>
+                                            <i class="fa-solid fa-star star-yellow"></i>
+                                        <% } else { %>
+                                            <i class="fa-solid fa-star"></i>
+                                        <% } %>
+                                    <% } %>
+                                    <span class="product-detail__rating-count">(<%= product.rating_count || 0 %> đánh giá)</span>
+                                    <span class="product-detail__sold">Đã bán <%= product.sold_count || 0 %></span>
+                                </div>
+
+                                <div class="product-detail__price-box">
+                                    <% if (product.beforePrice && product.beforePrice > product.SalesPrice) { %>
+                                        <span class="product-detail__price-old"><%= (product.beforePrice || 0).toLocaleString() %> vnđ</span>
+                                        <span class="product-detail__price-current"><%= (product.SalesPrice || 0).toLocaleString() %> vnđ</span>
+                                        <span class="product-detail__discount">
+                                            -<%= Math.round((1 - product.SalesPrice / product.beforePrice) * 100) %>%
+                                        </span>
+                                    <% } else { %>
+                                        <span class="product-detail__price-current"><%= (product.SalesPrice || 0).toLocaleString() %> vnđ</span>
+                                    <% } %>
+                                </div>
+
+                                <div class="product-detail__meta">
+                                    <div class="product-detail__meta-item">
+                                        <span class="product-detail__meta-label">Thương hiệu:</span>
+                                        <span class="product-detail__meta-value"><%= product.brand || 'Bell Đức' %></span>
+                                    </div>
+                                    <div class="product-detail__meta-item">
+                                        <span class="product-detail__meta-label">Xuất xứ:</span>
+                                        <span class="product-detail__meta-value"><%= product.origin || 'Việt Nam' %></span>
+                                    </div>
+                                    <div class="product-detail__meta-item">
+                                        <span class="product-detail__meta-label">Tình trạng:</span>
+                                        <% if (product.stock > 0) { %>
+                                            <span class="product-detail__meta-value product-detail__in-stock">Còn hàng (<%= product.stock %>)</span>
+                                        <% } else { %>
+                                            <span class="product-detail__meta-value product-detail__out-stock">Hết hàng</span>
+                                        <% } %>
+                                    </div>
+                                </div>
+
+                                <!-- Form Thêm Giỏ Hàng -->
+                                <form action="/cart/add" method="POST">
+                                    <input type="hidden" name="productId" value="<%= product.id %>">
+                                    
+                                    <!-- Số lượng -->
+                                    <div class="product-detail__quantity">
+                                        <span class="product-detail__quantity-label">Số lượng:</span>
+                                        <div class="product-detail__quantity-controls">
+                                            <button type="button" class="product-detail__qty-btn" id="qty-decrease">-</button>
+                                            <input type="number" name="quantity" value="1" min="1" max="<%= product.stock || 99 %>" class="product-detail__qty-input" id="qty-input">
+                                            <button type="button" class="product-detail__qty-btn" id="qty-increase">+</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Actions -->
+                                    <div class="product-detail__actions">
+                                        <button type="submit" class="btn product-detail__add-cart" <%= product.stock <= 0 ? 'disabled' : '' %>>
+                                            <i class="ti-shopping-cart"></i> Thêm vào giỏ hàng
+                                        </button>
+                                        <button type="button" class="btn btn--primary product-detail__buy-now" onclick="this.form.submit();" <%= product.stock <= 0 ? 'disabled' : '' %>>
+                                            Mua ngay
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="product-detail__description">
+                        <h3 class="product-detail__section-title">Mô tả sản phẩm</h3>
+                        <div class="product-detail__desc-content">
+                            <% if (product.description) { %>
+                                <%- product.description %>
+                            <% } else { %>
+                                <p>Sản phẩm <%= product.ProductName %> chính hãng từ Bell Đức. Chất lượng đảm bảo, giá tốt nhất thị trường.</p>
+                            <% } %>
+                        </div>
+                    </div>
+
+                    <!-- Related Products -->
+                    <% if (typeof relatedProducts !== 'undefined' && relatedProducts.length > 0) { %>
+                    <div class="product-detail__related">
+                        <h3 class="product-detail__section-title">Sản phẩm liên quan</h3>
+                        <div class="row">
+                            <% relatedProducts.forEach(function(p) { %>
+                            <div class="c-6 m-4 l-3 xl-3 xxl-24 col">
+                                <a class="home-product__item" href="/products/<%= p.id %>">
+                                    <div class="home-product__item__img" 
+                                    style="background-image: url(/assets/img/products/<%= p.product_image %>);">
+                                    </div>
+                                    <h5 class="home-product__item__name"><%= p.ProductName %></h5>
+                                    <div class="home-product__item__price">
+                                        <span class="home-product__item__price--old"><%= (p.beforePrice || 0).toLocaleString() %> vnđ</span>
+                                        <span class="home-product__item__price--new"><%= (p.SalesPrice || 0).toLocaleString() %> vnđ</span>
+                                    </div>
+                                    <div class="home-product__item__footer">
+                                        <span class="home-product__item__footer__band"><%= p.brand || 'Bell Đức' %></span>
+                                        <span class="home-product__item__footer__origin"><%= p.origin || 'Việt Nam' %></span>
+                                    </div>
+                                    <% if (p.beforePrice && p.beforePrice > 0) { %>
+                                    <div class="home-product__item__sale-tag">
+                                        <div class="home-product__item__sale-tag__percent">
+                                            <span><%= Math.round((1 - p.SalesPrice / p.beforePrice) * 100) %></span><span class="home-product__item__sale-tag__symbol">%</span>
+                                        </div>
+                                        <div class="home-product__item__sale-tag__info">SALE</div>
+                                    </div>
+                                    <% } %>
+                                </a>
+                            </div>
+                            <% }); %>
+                        </div>
+                    </div>
+                    <% } %>
+                </div>
+            </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const qtyInput = document.getElementById('qty-input');
+    const btnDecrease = document.getElementById('qty-decrease');
+    const btnIncrease = document.getElementById('qty-increase');
+
+    if (qtyInput && btnDecrease && btnIncrease) {
+        btnDecrease.addEventListener('click', (e) => {
+            e.preventDefault(); // Prevent form submission
+            let val = parseInt(qtyInput.value) || 1;
+            if (val > 1) {
+                qtyInput.value = val - 1;
+            }
+        });
+
+        btnIncrease.addEventListener('click', (e) => {
+            e.preventDefault(); // Prevent form submission
+            let val = parseInt(qtyInput.value) || 1;
+            let max = parseInt(qtyInput.getAttribute('max')) || 99;
+            if (val < max) {
+                qtyInput.value = val + 1;
+            }
+        });
+    }
+});
+</script>
+
+<%- include('partials/footer') %>
+    </div>
+<%- include('partials/auth-modal') %>
+    <!-- JS -->
+    <script src="/assets/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<%- include('partials/header') %>
+<link rel="stylesheet" href="/assets/css/cart-checkout.css">
+
+<div class="checkout-page">
+    <div class="grid wide">
+        
+        <form action="/checkout" method="POST" class="checkout-grid">
+            <!-- Cột trái: Thông tin giao hàng -->
+            <div class="checkout-left">
+                <div class="checkout-container">
+                    <h2 class="page-title">Thông tin giao hàng</h2>
+                    
+                    <div class="checkout-form-group">
+                        <label class="checkout-label">Họ và tên *</label>
+                        <input type="text" name="full_name" class="checkout-input" value="<%= user ? user.full_name : '' %>" required placeholder="Nhập họ và tên người nhận">
+                    </div>
+
+                    <div class="checkout-form-group">
+                        <label class="checkout-label">Số điện thoại *</label>
+                        <input type="tel" name="phone" class="checkout-input" value="<%= user ? user.phone || '' : '' %>" required placeholder="Nhập số điện thoại">
+                    </div>
+
+                    <div class="checkout-form-group">
+                        <label class="checkout-label">Địa chỉ nhận hàng *</label>
+                        <input type="text" name="address" class="checkout-input" value="<%= user ? user.address || '' : '' %>" required placeholder="Ví dụ: Số 10, Đường X, Phường Y, Quận Z">
+                    </div>
+
+                    <div class="checkout-form-group">
+                        <label class="checkout-label">Ghi chú đơn hàng (tuỳ chọn)</label>
+                        <textarea name="note" class="checkout-textarea" placeholder="Ghi chú thêm về đơn hàng..."></textarea>
+                    </div>
+                </div>
+
+                <div class="checkout-container">
+                    <h2 class="page-title">Phương thức thanh toán</h2>
+                    <div class="payment-methods">
+                        <label class="payment-method-label">
+                            <input type="radio" name="payment_method" value="cod" checked>
+                            <span class="payment-method-name">Thanh toán khi nhận hàng (COD)</span>
+                        </label>
+                        <label class="payment-method-label">
+                            <input type="radio" name="payment_method" value="vnpay">
+                            <span class="payment-method-name">Thanh toán VNPay (Sandbox)</span>
+                        </label>
+                        <label class="payment-method-label">
+                            <input type="radio" name="payment_method" value="momo">
+                            <span class="payment-method-name">Thanh toán MoMo (Sandbox)</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột phải: Tóm tắt đơn hàng -->
+            <div class="checkout-right">
+                <div class="checkout-container">
+                    <h2 class="page-title">Đơn hàng của bạn</h2>
+                    
+                    <div class="cart-items-preview" style="max-height: 300px; overflow-y: auto; margin-bottom: 20px; padding-right: 10px;">
+                        <% cartItems.forEach(item => { %>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dashed #e2e8f0;">
+                                <div style="display: flex; gap: 12px;">
+                                    <img src="/assets/img/products/<%= item.product_image %>" style="width: 50px; height: 50px; object-fit: contain; border-radius: 4px; border: 1px solid #e2e8f0;">
+                                    <div>
+                                        <div style="font-size: 1.4rem; font-weight: 600;"><%= item.ProductName %></div>
+                                        <div style="font-size: 1.3rem; color: #64748b;">Số lượng: <%= item.quantity %></div>
+                                    </div>
+                                </div>
+                                <div style="font-size: 1.4rem; font-weight: 600; color: var(--primary-color);">
+                                    <%= ((item.SalesPrice || 0) * item.quantity).toLocaleString() %>đ
+                                </div>
+                            </div>
+                        <% }) %>
+                    </div>
+
+                    <div class="cart-summary-row">
+                        <span>Tạm tính:</span>
+                        <span><%= (cartTotal || 0).toLocaleString() %>đ</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span>Phí vận chuyển:</span>
+                        <span>0đ</span>
+                    </div>
+                    <div class="cart-summary-row cart-summary-total">
+                        <span>Tổng cộng:</span>
+                        <span><%= (cartTotal || 0).toLocaleString() %>đ</span>
+                    </div>
+
+                    <button type="submit" class="btn-checkout">ĐẶT HÀNG NGAY</button>
+                </div>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+<%- include('partials/footer') %>

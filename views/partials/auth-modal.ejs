@@ -1,0 +1,133 @@
+<% if (!user) { %>
+    <!-- Modal -->
+    <div class="modal">
+        <div class="modal__overlay">
+        </div>
+        <div class="modal__body">
+            <!-- Authen form -->    
+                <!-- Login Form -->
+                <div class="auth-form">
+                    <div class="auth-form__container">
+                        <form action="/auth/login" method="POST">
+                            <div class="auth-form__header">
+                                <h3 class="auth-form__heading">Đăng nhập</h3>
+                                <span class="auth-form__sbtn">Đăng ký</span>
+                            </div>
+                            <% if (typeof error !== 'undefined' && error && error.length > 0) { %>
+                                <div class="auth-form__error" style="color: #ef4444; padding: 8px 16px; font-size: 1.3rem;">
+                                    <%= error %>
+                                </div>
+                            <% } %>
+                            <div class="auth-form__form">
+                                <div class="auth-form__group">
+                                    <input type="text" name="username" class="auth-form__input" placeholder="Nhập tên đăng nhập" required>
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="password" name="password" class="auth-form__input" placeholder="Nhập mật khẩu" required>
+                                </div>  
+                            </div>
+                        
+                            <div class="auth-form__help">
+                                <a href="#" class="auth-form__help-link">
+                                    Quên mật khẩu？
+                                </a>
+                            </div>
+
+                            <div class="auth-form__controls">
+                                <button type="button" class="btn auth-form__back">TRỞ LẠI</button>
+                                <button type="submit" class="btn btn--primary ">ĐĂNG NHẬP</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="auth-form__socials">
+                        <a href="#" class="btn btn--with-icon fb-btn">
+                            <i class="ti-facebook"></i>
+                            Kết nối với Facebook
+                        </a>
+                        <a href="#" class="btn btn--with-icon gg-btn">
+                            <i class="ti-google"></i>
+                            Kết nối với Google
+                        </a>
+                    </div>
+
+                </div>
+                <!-- Register Form -->
+                 <div class="auth-form">
+                    <div class="auth-form__container">
+                        <form action="/auth/register" method="POST">
+                            <div class="auth-form__header">
+                                <h3 class="auth-form__heading">Đăng ký</h3>
+                                <span class="auth-form__sbtn">Đăng nhập</span>
+                            </div>
+                            <div class="auth-form__form">
+                                <div class="auth-form__group">
+                                    <input type="text" name="username" class="auth-form__input" placeholder="Nhập tên đăng nhập" required>
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="email" name="email" class="auth-form__input" placeholder="Nhập email" required>
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="password" name="password" class="auth-form__input" placeholder="Nhập mật khẩu" required>
+                                </div>
+                                <div class="auth-form__group">
+                                    <input type="password" name="confirmPassword" class="auth-form__input" placeholder="Nhập lại mật khẩu" required>
+                                </div>
+                            </div>
+                        
+                            <div class="auth-form__aside">
+                                <p class="auth-form__policy-text">
+                                    Bằng việc đăng ký, bạn đã đồng ý với Duckcute Shop về
+                                    <a href="#" class="authen-form__text-link">Điều khoản dịch vụ</a>
+                                    &
+                                    <a href="#" class="authen-form__text-link">Chính sách bảo mật</a>
+                                </p>
+                            </div>
+
+                            <div class="auth-form__controls">
+                                <button type="button" class="btn auth-form__back">TRỞ LẠI</button>
+                                <button type="submit" class="btn btn--primary ">ĐĂNG KÝ</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="auth-form__socials">
+                        <a href="#" class="btn btn--with-icon fb-btn">
+                            <i class="ti-facebook"></i>
+                            Kết nối với Facebook
+                        </a>
+                        <a href="#" class="btn btn--with-icon gg-btn">
+                            <i class="ti-google"></i>
+                            Kết nối với Google
+                        </a>
+                    </div>
+                </div> 
+        </div>
+    </div>
+
+    <!-- Auto open modal if there are errors -->
+    <% if ((typeof error !== 'undefined' && error && error.length > 0) || (typeof success !== 'undefined' && success && success.length > 0)) { %>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.querySelector(".modal");
+            if (modal) {
+                modal.style.display = "flex";
+                // Determine which form to show
+                const loginForm = document.querySelectorAll(".auth-form")[0];
+                const registerForm = document.querySelectorAll(".auth-form")[1];
+                
+                // If it's a success message, it usually means registration succeeded, so show login
+                <% if (typeof success !== 'undefined' && success && success.length > 0) { %>
+                    alert("<%= success %>");
+                    loginForm.style.display = "flex";
+                    registerForm.style.display = "none";
+                <% } else { %>
+                    // Default to login form showing error, you could make it smarter to detect which form had the error
+                    loginForm.style.display = "flex";
+                    registerForm.style.display = "none";
+                <% } %>
+            }
+        });
+    </script>
+    <% } %>
+<% } %>

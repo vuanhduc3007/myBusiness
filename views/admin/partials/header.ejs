@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= typeof title !== 'undefined' ? title + ' - Admin Duckcute Shop' : 'Admin Duckcute Shop' %></title>
+    <link rel="icon" type="image/png" href="/assets/img/logo/duck_logo_circle_transparent.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/font/icon/themify-icons/themify-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body>
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="admin-sidebar__logo">
+                Duckcute Admin
+            </div>
+            <nav class="admin-sidebar__nav">
+                <a href="/admin" class="admin-sidebar__link <%= typeof title !== 'undefined' && title === 'Bảng điều khiển' ? 'active' : '' %>">
+                    <i class="ti-dashboard"></i> Bảng điều khiển
+                </a>
+                <a href="/admin/products" class="admin-sidebar__link <%= typeof title !== 'undefined' && title === 'Quản lý Sản phẩm' ? 'active' : '' %>">
+                    <i class="ti-package"></i> Quản lý sản phẩm
+                </a>
+                <a href="/admin/orders" class="admin-sidebar__link <%= typeof title !== 'undefined' && title === 'Quản lý Đơn hàng' ? 'active' : '' %>">
+                    <i class="ti-receipt"></i> Quản lý đơn hàng
+                </a>
+            </nav>
+            <div class="admin-sidebar__logout">
+                <a href="/auth/logout">
+                    <i class="ti-power-off"></i> Đăng xuất
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="admin-content">
+            <header class="admin-header">
+                <h1 class="admin-header__title"><%= typeof title !== 'undefined' ? title : 'Bảng điều khiển' %></h1>
+                <div class="admin-header__user">
+                    <i class="ti-user"></i> Xin chào, <%= typeof user !== 'undefined' ? user.full_name : 'Admin' %>
+                </div>
+            </header>
+
+            <main class="admin-main">
+                <!-- Flash Messages -->
+                <% if (typeof success !== 'undefined' && success.length > 0) { %>
+                    <div style="background-color: #dcfce7; color: #15803d; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                        <%= success[0] %>
+                    </div>
+                <% } %>
+                <% if (typeof error !== 'undefined' && error.length > 0) { %>
+                    <div style="background-color: #fee2e2; color: #b91c1c; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                        <%= error[0] %>
+                    </div>
+                <% } %>

@@ -1,0 +1,83 @@
+<%- include('partials/header') %>
+<link rel="stylesheet" href="/assets/css/cart-checkout.css">
+
+<div class="cart-page">
+    <div class="grid wide">
+        <div class="cart-container">
+            <h1 class="page-title">Giỏ hàng của bạn</h1>
+
+            <% if (cartItems && cartItems.length > 0) { %>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Đơn giá</th>
+                            <th>Số lượng</th>
+                            <th>Thành tiền</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% cartItems.forEach(item => { %>
+                            <tr class="cart-item">
+                                <td>
+                                    <div class="cart-product-info">
+                                        <img src="/assets/img/products/<%= item.product_image %>" alt="<%= item.ProductName %>" class="cart-product-img">
+                                        <a href="/products/<%= item.product_id %>" class="cart-product-name"><%= item.ProductName %></a>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="cart-price"><%= (item.SalesPrice || 0).toLocaleString() %>đ</span>
+                                </td>
+                                <td>
+                                    <form action="/cart/update" method="POST" class="cart-quantity-controls">
+                                        <input type="hidden" name="productId" value="<%= item.product_id %>">
+                                        <button type="submit" name="action" value="decrease" class="cart-qty-btn"><i class="ti-minus"></i></button>
+                                        <input type="text" value="<%= item.quantity %>" class="cart-qty-input" readonly>
+                                        <button type="submit" name="action" value="increase" class="cart-qty-btn"><i class="ti-plus"></i></button>
+                                    </form>
+                                </td>
+                                <td>
+                                    <span class="cart-price"><%= ((item.SalesPrice || 0) * item.quantity).toLocaleString() %>đ</span>
+                                </td>
+                                <td style="text-align: center;">
+                                    <form action="/cart/remove/<%= item.product_id %>" method="POST" style="display:inline;">
+                                        <button type="submit" class="cart-remove-btn" title="Xoá sản phẩm">
+                                            <i class="ti-trash"></i>
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        <% }) %>
+                    </tbody>
+                </table>
+
+                <div class="cart-summary">
+                    <div class="cart-summary-box">
+                        <div class="cart-summary-row">
+                            <span>Tổng sản phẩm:</span>
+                            <span><%= cartItems.reduce((acc, item) => acc + item.quantity, 0) %></span>
+                        </div>
+                        <div class="cart-summary-row cart-summary-total">
+                            <span>Tổng tiền:</span>
+                            <span><%= (cartTotal || 0).toLocaleString() %>đ</span>
+                        </div>
+                        <a href="/checkout" class="btn-checkout">Tiến hành đặt hàng</a>
+                    </div>
+                </div>
+
+            <% } else { %>
+                <div class="cart-empty">
+                    <div class="cart-empty-icon">
+                        <i class="ti-shopping-cart-full"></i>
+                    </div>
+                    <div class="cart-empty-text">Giỏ hàng của bạn đang trống!</div>
+                    <a href="/products" class="btn-continue">Tiếp tục mua sắm</a>
+                </div>
+            <% } %>
+
+        </div>
+    </div>
+</div>
+
+<%- include('partials/footer') %>

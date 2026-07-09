@@ -1,0 +1,313 @@
+/* Giao diện chung Giỏ hàng & Thanh toán */
+.cart-page, .checkout-page {
+    background-color: #f8fafc;
+    min-height: 80vh;
+    padding: 40px 0;
+    font-family: 'Nunito', sans-serif;
+}
+
+.cart-container, .checkout-container {
+    background-color: var(--white-color);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-size: 2.4rem;
+    color: var(--text-color);
+    margin-bottom: 24px;
+    font-weight: 700;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 16px;
+}
+
+/* Giỏ hàng (Cart) */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-table th {
+    text-align: left;
+    padding: 16px;
+    background-color: #f1f5f9;
+    color: var(--textdark-color);
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.cart-table th:first-child { border-top-left-radius: 8px; border-bottom-left-radius: 8px; }
+.cart-table th:last-child { border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+
+.cart-item {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.cart-item td {
+    padding: 20px 16px;
+    vertical-align: middle;
+}
+
+.cart-product-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cart-product-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.cart-product-name {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.cart-product-name:hover {
+    color: var(--primary-color);
+}
+
+.cart-price {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.cart-quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-qty-btn {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.cart-qty-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.cart-qty-input {
+    width: 40px;
+    height: 32px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.cart-remove-btn {
+    color: #ef4444;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cart-remove-btn:hover {
+    transform: scale(1.1);
+}
+
+.cart-summary {
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cart-summary-box {
+    background: #f8fafc;
+    padding: 24px;
+    border-radius: 12px;
+    min-width: 300px;
+}
+
+.cart-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    font-size: 1.6rem;
+    color: var(--text-color);
+}
+
+.cart-summary-total {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    border-top: 2px solid #e2e8f0;
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.btn-checkout {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, var(--primary-color), #FFD6E0);
+    color: var(--white-color);
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 24px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-checkout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(147, 197, 253, 0.4);
+}
+
+.cart-empty {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.cart-empty-icon {
+    font-size: 60px;
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+.cart-empty-text {
+    font-size: 1.8rem;
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+.btn-continue {
+    display: inline-block;
+    padding: 12px 32px;
+    background: #fff;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 8px;
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-continue:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+/* Thanh toán (Checkout) */
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.checkout-form-group {
+    margin-bottom: 20px;
+}
+
+.checkout-label {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 8px;
+}
+
+.checkout-input, .checkout-textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1.4rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.checkout-input:focus, .checkout-textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.2);
+}
+
+.checkout-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.payment-method-label {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.payment-method-label:hover {
+    background: #f8fafc;
+}
+
+.payment-method-label input {
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+}
+
+.payment-method-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.payment-method-desc {
+    font-size: 1.3rem;
+    color: #64748b;
+    margin-left: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+    .cart-table th { display: none; }
+    .cart-table, .cart-table tbody, .cart-item, .cart-item td {
+        display: block;
+        width: 100%;
+    }
+    .cart-item { margin-bottom: 24px; padding-bottom: 24px; }
+    .cart-item td { padding: 8px 0; text-align: right; }
+    .cart-product-info { justify-content: space-between; }
+    .cart-quantity-controls { justify-content: flex-end; }
+}
